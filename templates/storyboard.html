@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Storyboard</title>
+</head>
+<body>
+    <h1>Generated Storyboard</h1>
+
+    {% for panel in storyboard %}
+        <div style="margin-bottom: 40px;">
+            <h3>Scene:</h3>
+            <p>{{ panel.text }}</p>
+
+            <img src="{{ panel.image }}" width="400"><br>
+
+            <details>
+                <summary>Prompt Used</summary>
+                <p>{{ panel.prompt }}</p>
+            </details>
+        </div>
+    {% endfor %}
+
+    <a href="/">Go Back</a>
+</body>
+</html>
